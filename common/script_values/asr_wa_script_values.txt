@@ -223,3 +223,11 @@ asr_wa_wilderness_districts_base_biomass_cost_mult_value = {
   add = modifier:planet_wilderness_districts_base_biomass_cost_mult
   min = $MIN|0$
 }
+
+asr_wa_equivalent_pops_from_buildings_and_districts = {
+  base = 0
+  add = value:asr_wa_num_buildings_and_districts
+  mult = 0.005
+  min = 0
+  max = 2
+}

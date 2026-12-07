@@ -6,4 +6,4 @@ tags={
 name="生体荒野加强"
 picture="thumbnail.png"
 supported_version="v4.6.*"
-remote_file_id="3589240156"
+# remote_file_id="3589240156"

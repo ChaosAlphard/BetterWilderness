@@ -118,3 +118,20 @@ triggered_planet_modifier = {
     FOOD = 3
   }
 }
+# 信息厅
+triggered_planet_modifier = {
+  potential = {
+    irs_hja_is_installed = no
+    owner? = {
+      any_owned_megastructure = {
+        is_megastructure_galactic_halls = yes
+        has_megastructure_module = galactic_hall_module_information
+      }
+    }
+  }
+  inline_script = {
+    script = asr_wa/shared/researcher_upkeep_convert
+    MINERAL = -0.67
+    FOOD = 0.5
+  }
+}
