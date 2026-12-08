@@ -14,6 +14,9 @@
 @wa_b3_biomass = 200
 @wa_b4_biomass = 400
 
+@wa_district_city_biomass = 200
+@wa_district_rural_biomass = 200
+
 # 影响建筑花费
 @wa_b1_mixed = 200
 @wa_b2_mixed = 300
